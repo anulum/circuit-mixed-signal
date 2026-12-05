@@ -24,7 +24,7 @@ LIFECYCLE = "public_repository"
 PUBLIC_REMOTE = "https://github.com/anulum/circuit-mixed-signal"
 PROFILE_SHA256 = "f453a70eae008c41f8d26a1f495ec3636f64739bcedb9caac0bdf8774300905c"
 STANDARD_SHA256 = "8421674a61444474447fad2f4d2bfc54dc5a1ea12ae988785e57dbcab385938c"
-LOCK_SHA256 = "9499bcfdcf5ba85fb1fc3e7ab12f8c84e7672f3d037396dc2950c792038255fa"
+LOCK_SHA256 = "e5ed5d6ecf4b42d9f69ec8fb9d77a27a9cc2b57f6f08c6c6242f6498941ee1ce"
 MAX_INPUT_BYTES = 1_048_576
 #: The two record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (

@@ -21,3 +21,4 @@ Repository foundation and validation tooling are being prepared. There is no rel
 ### Changed
 
 - The open Dependabot updates are adopted: the development lock moves griffelib to 2.4.1, mkdocs-material to 9.8.1, mkdocstrings to 1.0.8, mkdocstrings-python to 2.0.11, reuse to 6.3.0, ruff to 0.17.6 and uv to 0.13.10; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5; CI installs uv 0.13.10, the locked version. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
+- The open Dependabot updates are adopted: the development lock moves mkdocs-material to 9.8.2. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
