@@ -1,0 +1,29 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Circuit Mixed-Signal",
+  "description": "Architecture-only repository validation tooling and design for deterministic coupled digital, analogue and electro-optic co-simulation: assume-guarantee boundary contracts, calibrated behavioural macromodel error bounds, multi-rail power ramp sequencing, phase-locked-loop lock qualification and synchronous reset release ordering. No mixed-signal co-simulation runner, macromodel calibrator, sequencing checker or qualified record schema is released.",
+  "version": "0.1.0",
+  "datePublished": "2026-12-08",
+  "identifier": "https://doi.org/10.5281/zenodo.24984780",
+  "license": "https://spdx.org/licenses/AGPL-3.0-or-later",
+  "codeRepository": "https://github.com/anulum/circuit-mixed-signal",
+  "issueTracker": "https://github.com/anulum/circuit-mixed-signal/issues",
+  "readme": "https://github.com/anulum/circuit-mixed-signal/blob/main/README.md",
+  "url": "https://anulum.li/",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0009-3560-0851",
+      "givenName": "Miroslav",
+      "familyName": "Šotek"
+    }
+  ],
+  "keywords": [
+    "mixed-signal co-simulation",
+    "behavioural macromodel calibration",
+    "power and reset sequencing",
+    "evidence provenance"
+  ],
+  "programmingLanguage": "Python"
+}
