@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - digital, analogue and photonic result records;
 - behavioural macromodels and calibration tables;
 - multi-rail power-ramp and reset schedules.
 
 They grant no authority to:
+
 - waive SPICE calibration of behavioural macromodels;
 - import sibling domain-solver code directly;
 - issue tapeout sign-off or publish.

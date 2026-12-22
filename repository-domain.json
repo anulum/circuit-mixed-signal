@@ -13,10 +13,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "CIRCUIT-MIXED-SIGNAL",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "1bccf0db9de96d7d59b9a2e7ada0e15e3a29eb4548dacd5e66d0bc952d610865",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "d4125c7777103bf9d8809e6e1c0dad08abbb8834facb19c0f13c3642b9385c70",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",

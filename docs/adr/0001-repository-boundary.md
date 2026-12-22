@@ -17,6 +17,7 @@ Mixed-signal chips fail at the seams between digital control, analogue bias/cloc
 ## Decision
 
 **What Circuit Mixed-Signal owns:**
+
 - coupled operation;
 - coupled result;
 
@@ -39,5 +40,6 @@ Mixed-signal chips fail at the seams between digital control, analogue bias/cloc
 **What it cannot qualify:** unimplemented schemas, solvers, hardware or sign-off verdicts.
 
 **Architectural consequences:**
+
 - Circuit Mixed-Signal imports only Circuit Core, Circuit Technology and Circuit Flow, consuming sibling results as digest-pinned records;
 - power sequencing, PLL lock qualification, reset ordering and calibrated macromodel error bounds have one dedicated owner.

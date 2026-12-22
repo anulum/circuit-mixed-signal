@@ -13,6 +13,7 @@ CIRCUIT-MIXED-SIGNAL — repository foundation
 This checkout's repository foundation is under qualification. Another repository's tests or coverage do not qualify it.
 
 **Not qualified here:**
+
 - any coupled-operation or coupled-result schema;
 - co-simulation execution or macromodel calibration;
 - any mixed-signal circuit.
@@ -20,6 +21,7 @@ This checkout's repository foundation is under qualification. Another repository
 ## Maintained scope
 
 The Python repository controls and their dedicated tests are enrolled in:
+
 - Ruff linting and formatting;
 - strict mypy;
 - native NumPy-style documentation;
@@ -43,6 +45,7 @@ The Python repository controls and their dedicated tests are enrolled in:
 - **Workflows.** A static workflow policy check is not hosted execution.
 
 **The maintained repository controls do not establish:**
+
 - domain correctness or physical sign-off;
 - a release or DOI;
 - hosted acceptance.

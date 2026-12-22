@@ -31,6 +31,7 @@ Circuit Mixed-Signal is part of the **SC Neuromorphic Computing Systems** group 
 </p>
 
 **What does not exist yet:**
+
 - a coupled co-simulation coordinator or macromodel calibration checker;
 - a registered runtime record schema;
 - a qualified mixed-signal interface model.
@@ -59,6 +60,7 @@ Circuit Mixed-Signal is part of the **SC Neuromorphic Computing Systems** group 
 **Capability registration and handoffs:** Registers the mixed-signal tool-profile manifest with Circuit Core and delivers coupled results to Circuit Physical, Circuit Acceptance, Circuit Lab and Spike Encoder Characteriser.
 
 **Explicit non-claims and operating boundaries:**
+
 - It imports Circuit Core, Circuit Technology and Circuit Flow only — never importing Circuit Digital, Circuit Analog or Circuit Photonics code directly.
 - Every coupled verification run works deterministically without machine learning.
 - Uncalibrated real-number behavioural models cannot stand for transistor-level physics at sign-off.
@@ -66,6 +68,7 @@ Circuit Mixed-Signal is part of the **SC Neuromorphic Computing Systems** group 
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -86,6 +89,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
@@ -119,6 +123,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

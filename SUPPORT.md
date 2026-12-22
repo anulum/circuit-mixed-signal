@@ -10,7 +10,7 @@ CIRCUIT-MIXED-SIGNAL — repository foundation
 
 # Support
 
-For questions about project scope, licensing or contributions, contact Miroslav Šotek, ANULUM, at protoscience@anulum.li.
+For questions about project scope, licensing or contributions, contact Miroslav Šotek, ANULUM, at <protoscience@anulum.li>.
 
 The repository foundation is under construction. There is no released package, mixed-signal co-simulation service, installation support commitment or qualified coupled testbench. Do not rely on planned records for a boundary-interface, macromodel-fidelity, power-sequencing or reset-release sign-off decision.
 

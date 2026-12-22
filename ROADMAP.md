@@ -13,6 +13,7 @@ CIRCUIT-MIXED-SIGNAL — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -27,12 +28,14 @@ CIRCUIT-MIXED-SIGNAL — repository foundation
 3. **Multi-rail `dv/dt` ramp, PLL lock-detect and reset-release co-simulation harness** via Circuit Flow.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - public activation and release.
 
 No availability date is promised. No performance, yield or productivity gain is promised either.
