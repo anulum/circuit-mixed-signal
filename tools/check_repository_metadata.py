@@ -22,7 +22,7 @@ REPOSITORY_NAME = "CIRCUIT-MIXED-SIGNAL"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/circuit-mixed-signal"
-LOCK_SHA256 = "617937777731da61c70fb83a32cc7a11cbb46372bc8101fc43a4c8d104223b8c"
+LOCK_SHA256 = "1aa3cef6322748de24d3b14aaa4363e24904bfdc0a5e21d6081b941fd26afad7"
 MAX_INPUT_BYTES = 1_048_576
 #: The two record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
