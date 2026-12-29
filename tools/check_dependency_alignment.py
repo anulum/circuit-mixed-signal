@@ -22,7 +22,7 @@ from typing import TextIO, TypedDict, cast
 
 from bootstrap_native_tools import bootstrap_native_tools
 
-PROVENANCE_SHA256 = "33aee64c8b7ab9d17a9668098afa82a792c1d97af911c530c8ada98c049ba339"
+PROVENANCE_SHA256 = "ce977104281d2121e6842755a9dd04a1e6c83b6a6b4de820c44accb5e49c8878"
 MAX_INPUT_BYTES = 2_097_152
 
 
