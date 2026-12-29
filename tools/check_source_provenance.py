@@ -51,7 +51,7 @@ SELECTED_ORIGINALS = {
     "vendor/axe-core-4.14.1/axe.min.js": "29348999450cdf2849a8e70b7912fc2da85a849da39c0d0d5394f51d4a9ed95c",
     "vendor/axe-core-4.14.1/LICENSE": "af175b9d96ee93c21a036152e1b905b0b95304d4ae8c2c921c7609100ba8df7e",
     "LICENSES/MPL-2.0.txt": "af175b9d96ee93c21a036152e1b905b0b95304d4ae8c2c921c7609100ba8df7e",
-    "REUSE.toml": "7262652bf68be879aea5eb197bc6486b484ca3ef4737ea63c775ca374ce39a33",
+    "REUSE.toml": "ccd535fa86000381f4099870dd5834528a7b45ccb8a7da849b3e26f39e9c82fc",
     "docs/assets/anulum_logo.png": "fe4b3b24226e87045d4aac09284f30ee8a83bd95f9af0509272a063e284067d3",
     "docs/assets/anulum_logo_company.jpg": "9da6307f95e6873a8cfd832711198585f3c941643ba34e294ecdee75c969ac98",
     "docs/assets/fortis_studio_logo.jpg": "2ca030309b1c4a8dafcf0cf9de57d2b44fa6ff7725aa915ddb1bdd4718dc9b06",
