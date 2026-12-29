@@ -22,7 +22,7 @@ from typing import TextIO, TypedDict, cast
 
 from bootstrap_native_tools import bootstrap_native_tools
 
-PROVENANCE_SHA256 = "487d8f2198af16a2f9cf82fef8285570e4166689092f57da8387e755e7612523"
+PROVENANCE_SHA256 = "33aee64c8b7ab9d17a9668098afa82a792c1d97af911c530c8ada98c049ba339"
 MAX_INPUT_BYTES = 2_097_152
 
 
@@ -138,7 +138,7 @@ def validate_dependency_alignment(root: Path) -> DependencyReport:
 
     Parameters
     ----------
-    root : pathlib.Path
+    root : Path
         Caller-selected checkout. Every file is read-only and bounded to two
         MiB. No input field can select policy, a command or a metadata location.
 
@@ -150,7 +150,7 @@ def validate_dependency_alignment(root: Path) -> DependencyReport:
     Notes
     -----
     The receipt is selected by a digest compiled into maintained source before
-    it is decoded. Its complete 111-package graph, active version constraints,
+    it is decoded. Its complete 116-package graph, active version constraints,
     extras closure, licences and source-artefact lock membership were checked
     when selecting the source. Runtime compares every original METADATA byte.
     It also requires the selected interpreter and executable console
@@ -200,9 +200,9 @@ def main(argv: list[str] | None = None, *, stdout: TextIO | None = None) -> int:
 
     Parameters
     ----------
-    argv : list of str or None
+    argv : list[str] | None
         Explicit arguments, or process arguments when None.
-    stdout : text stream or None
+    stdout : TextIO | None
         Report destination, defaulting to process standard output.
 
     Returns

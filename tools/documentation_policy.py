@@ -21,7 +21,7 @@ MAX_BYTES = 2_097_152
 SITE_PATH = "/circuit-mixed-signal/"
 SELECTED_INPUTS = {
     "mkdocs.yml": "d9cba56413c64d8a2dd1919632a92366223328499f8b1c621b77968823cd1ea4",
-    "tools/documentation_hooks.py": "b7cd5823ab990f5ac69003eee7b465697747e0af8acd739f76890f90429cace6",
+    "tools/documentation_hooks.py": "463932df3110ca4f73911bf74ac3f2c258e44c24e3fac979806757b0fab2bfbe",
     "CITATION.cff": "b697ec53033bf0509bc3a76c8633fc83613d7bf8ddf810a99f00d0cac8f61007",
     ".zenodo.json": "626458af3ccfcee3ecd34572b0b1732d40456118604d7f30d2a5bf2dc0c83c84",
 }
@@ -185,7 +185,7 @@ def validate_documentation_configuration(root: Path) -> DocumentationReport:
 
     Parameters
     ----------
-    root : pathlib.Path
+    root : Path
         Caller-selected checkout; no builder or documented module is invoked.
 
     Returns
