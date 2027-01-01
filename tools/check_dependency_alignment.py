@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Commercial license available
-# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
-# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# © Concepts 1996–2027 Miroslav Šotek. All rights reserved.
+# © Code 2020–2027 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
 # CIRCUIT-MIXED-SIGNAL — development dependency alignment
@@ -22,7 +22,7 @@ from typing import TextIO, TypedDict, cast
 
 from bootstrap_native_tools import bootstrap_native_tools
 
-PROVENANCE_SHA256 = "c63204fc51e1ae64f233a870688cd3e98cbef323e5021f662e088422b78890dc"
+PROVENANCE_SHA256 = "f2eed2c7a745b040c1c49903c2de204e12af78c21424139b27f3fd416b3a34c3"
 MAX_INPUT_BYTES = 2_097_152
 
 
